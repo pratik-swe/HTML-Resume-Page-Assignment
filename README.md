@@ -2,13 +2,13 @@
 
 A simple, semantic HTML resume project built using pure HTML5 semantic tags.
 
-## 🖥️ Preview
+##  Preview
 
 Here's what the resume looks like:
 
 ![Resume Preview](assets/preview.png)
 
-## ✅ What I Learned
+##  What I Learned
 
 In this project, I learned about:
 
@@ -69,7 +69,7 @@ In this project, I learned about:
 2. Right-click on `index.html`  
 3. Select **Open with Live Server**
 
-# 🚀 How to Push Your Project to GitHub (Quick Guide)
+#  How to Push Your Project to GitHub (Quick Guide)
 
 ## 1️⃣ Initialize Git
 Open terminal and go to your project folder:
@@ -100,7 +100,7 @@ git branch -M main
 git push -u origin main
 ```
 
-## Happy coding! 🚀
+## Happy coding! 
 
 If you ever get stuck or feel confused, that’s totally normal. Look things up, experiment, and keep going — every expert was once a beginner figuring things out step by step.
 
